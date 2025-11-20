@@ -1,0 +1,407 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+div header img{
+  height: auto;
+  width: 85%;
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+ .brand-red { /* Turns the brand name "Mesa Verde" red in color. */
+  color: red;
+}
+
+.mvlogo { /* Styles the logo in the Home page.*/
+  height: 50px;
+  width: 50px;
+}
+
+/* Navbar.css ------> Styles the NavBar of the Home page */
+.navbar-sunset-gradient {
+  /* Smooth horizontal gradient from light to your F76218 */
+  background: linear-gradient(
+    to right,
+    #FF9A70,  /* lighter start */
+    #FF832C,  /* mid-tone */
+    #F76218   /* your exact sunset color */
+  );
+  color: white;
+}
+
+/* Navbar brand and links */
+.navbar-sunset-gradient .navbar-brand,
+.navbar-sunset-gradient .nav-link {
+  color: white;
+  transition: color 0.3s ease;
+}
+
+/* Hover effect for links */
+.navbar-sunset-gradient .nav-link:hover {
+  color: #FFD1B3; /* soft highlight color on hover */
+  text-decoration: underline;
+}
+
+/* Active link styling */
+.navbar-sunset-gradient .nav-link.active {
+  font-weight: bold;
+  color: #FFD1B3; /* highlight active link */
+}
+
+/* <------ End of Navbar.css ------> */
+
+.img-fluid{ /* Styles the Mesa Verde picture in the Home page. */
+  margin-top: 2rem;
+  width: max-content;
+}
+
+.image-container {
+  position: relative; /* establishes a positioning context */
+  width: 100%;        /* or set a fixed width */
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.overlay-text {
+  position: absolute;   /* positions relative to the container */
+  top: 50%;             /* vertical center */
+  left: 50%;            /* horizontal center */
+  transform: translate(-50%, -50%); /* perfect centering */
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.7); /* makes text readable */
+  text-align: center;
+}
+
+/* <------ Start of AboutUs.css ------> */
+
+.about-card {
+  border: none;
+  transition: transform 0.2s;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+}
+
+.company-description {
+  background: linear-gradient(135deg, #fba16c, #f76218);
+  color: white;
+  max-width: 800px; /* limits width so it doesn’t stretch too far */
+}
+
+
+.card-title {
+  color: #f76218; /* Sunset red */
+}
+
+.card-subtitle {
+  font-style: italic;
+}
+
+/* <------ End of AboutUs.css ------> */
+
+
+/* <------ Start of ContactUs.css ------> */
+.contact-form {
+  width: 400px;
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.form-textarea {
+  height: 120px;
+  resize: none;
+}
+
+.form-button {
+  width: 100%;
+  padding: 10px;
+  background-color: #f76218;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.form-button:hover {
+  background-color: #d94e10;
+}
+
+/* <------ End of ContactUs.css ------> */
+
+/* <------ Start of ViewAllAccounts.css ------> */
+.custom-table {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.custom-table th {
+  background-color: #f76218 !important; /* Sunset color */
+}
+
+.custom-table tbody tr:hover {
+  background-color: #ffe4d1;
+  transition: 0.2s ease-in-out;
+}
+/* <------ End of ViewAllAccounts.css ------> */
+
+/* <------ Start of OnboardNewAccounts.css ------> */
+.onboarding-table th {
+  background-color: #f76218 !important; /* Sunset orange */
+}
+
+.onboarding-table tr:hover {
+  background-color: #ffe4d1 !important;
+}
+/* <------ End of OnboardNewAccounts.css ------> */
+
+/* <------ Start of CloseUserAccounts.css ------> */
+.close-account-table th {
+  background-color: #b30000 !important; /* deep red */
+}
+
+.close-account-table tr:hover {
+  background-color: #ffe5e5 !important;
+}
+/* <------ End of CloseUserAccounts.css ------> */
+
+/* <------ Start of ViewAllBranches.css ------> */
+.branches-table th {
+  background-color: #f76218 !important; /* Sunset theme */
+}
+
+.branches-table tr:hover {
+  background-color: #ffe6d8 !important;
+}
+
+.pagination-controls button {
+  min-width: 100px;
+}
+/* <------ End of ViewAllBranches.css ------> */
+
+/* <------ Start of ViewAllBanks.css ------> */
+.banks-table th {
+  background-color: #f76218 !important; /* Sunset gradient theme */
+}
+
+.banks-table tr:hover {
+  background-color: #ffe6d8 !important;
+}
+
+.pagination-controls button {
+  min-width: 100px;
+}
+/* <------ End of ViewAllBanks.css ------> */
+
+/* <------ Start of CloseBank.css ------> */
+.close-bank-form {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 2rem;
+  border-radius: 12px;
+  background: #ffe6d8; /* Sunset-themed background */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.close-bank-form label {
+  color: #f76218;
+}
+
+.close-bank-form ul {
+  padding-left: 1.5rem;
+}
+
+.close-bank-form button {
+  background-color: #f76218;
+  border: none;
+}
+
+.close-bank-form button:hover {
+  background-color: #d94f0f;
+}
+/* <------ End of CloseBank.css ------> */
+
+/* <------ Start of CreateNewBank.css ------> */
+.create-bank-form {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 2rem;
+  border-radius: 12px;
+  background: #ffe6d8; /* Sunset-themed background */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.create-bank-form label {
+  color: #f76218;
+}
+
+.create-bank-form button {
+  background-color: #f76218;
+  border: none;
+}
+
+.create-bank-form button:hover {
+  background-color: #d94f0f;
+}
+/* <------ End of CreateNewBank.css ------> */
+
+/* <------ Start of CloseBranch.css ------> */
+.close-branch-form {
+  max-width: 500px;
+  border-radius: 12px;
+  background: #ffe6d8; /* Sunset-themed */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.close-branch-form label {
+  color: #f76218;
+}
+
+.close-branch-form button {
+  background-color: #f76218;
+  border: none;
+}
+
+.close-branch-form button:hover {
+  background-color: #d94f0f;
+}
+/* <------ End of CloseBranch.css ------> */
+
+/* <------ Start of CreateNewBranch.css ------> */
+.create-branch-form {
+  max-width: 500px;
+  border-radius: 12px;
+  background: #ffe6d8; /* Sunset-themed */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.create-branch-form label {
+  color: #f76218;
+}
+
+.create-branch-form button {
+  background-color: #f76218; /* green for creation */
+  border: none;
+}
+
+.create-branch-form button:hover {
+  background-color: #d94f0f;
+}
+/* <------ End of CreateNewBranch.css ------> */
+
+
+/* NotFound Page Styling */
+.notfound-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #ff4b1f, #1fddff); /* Gradient background */
+  position: relative;
+  overflow: hidden;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.notfound-overlay {
+  background: rgba(0, 0, 0, 0.6); /* semi-transparent overlay */
+  color: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  max-width: 600px;
+  width: 100%;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.notfound-overlay h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.notfound-overlay p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.home-btn {
+  padding: 12px 25px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 50px;
+  background-color: #ff4b1f;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.home-btn:hover {
+  background-color: #ff781f;
+}
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+  .notfound-overlay h1 {
+    font-size: 1.5rem;
+  }
+
+  .notfound-overlay p {
+    font-size: 1rem;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
